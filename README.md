@@ -620,4 +620,4 @@ node .\tests\vps-panel.test.js
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Logan66666/Infinitoai&type=Date)](https://star-history.com/#Logan66666/Infinitoai&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=Logan66666/Infinitoai&type=Date)](https://star-history.dera.page/#Logan66666/Infinitoai&Date)
